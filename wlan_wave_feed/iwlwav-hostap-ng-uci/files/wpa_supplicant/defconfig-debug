@@ -628,6 +628,7 @@ CONFIG_OWE=y
 
 # Device Provisioning Protocol (DPP)
 CONFIG_DPP=y
+CONFIG_DPP2=y
 
 # Support of WPA WDS. Requires WPA support (enabled by default).
 CONFIG_WDS_WPA_SUPPLICANT=y

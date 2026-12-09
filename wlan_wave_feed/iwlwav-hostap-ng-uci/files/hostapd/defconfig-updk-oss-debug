@@ -429,6 +429,7 @@ CONFIG_WIFI_CERTIFICATION=y
 # Device Provisioning Protocol (DPP)
 # wpa_supplicant/README-DPP for details)
 CONFIG_DPP=y
+CONFIG_DPP2=y
 # Wired equivalent privacy (WEP)
 # WEP is an obsolete cryptographic data confidentiality algorithm that is not
 # considered secure. It should not be used for anything anymore. The

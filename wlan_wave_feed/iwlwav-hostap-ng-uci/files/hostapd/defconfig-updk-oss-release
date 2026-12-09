@@ -430,6 +430,7 @@ CONFIG_WDS_WPA=y
 # Device Provisioning Protocol (DPP)
 # wpa_supplicant/README-DPP for details)
 CONFIG_DPP=y
+CONFIG_DPP2=y
 
 # Wired equivalent privacy (WEP)
 # WEP is an obsolete cryptographic data confidentiality algorithm that is not
